@@ -1,0 +1,37 @@
+{
+  "annotations": {
+    "changelogDate": "20260616054638"
+  },
+  "applications": ["capstone_test24"],
+  "dto": "mapstruct",
+  "entityTableName": "customer_order",
+  "fields": [
+    {
+      "fieldName": "orderId",
+      "fieldType": "Long",
+      "options": {
+        "id": true
+      }
+    },
+    {
+      "fieldName": "orderDate",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "status",
+      "fieldType": "String"
+    }
+  ],
+  "name": "CustomerOrder",
+  "pagination": "pagination",
+  "relationships": [
+    {
+      "otherEntityName": "customer",
+      "otherEntityRelationshipName": "customerOrders",
+      "relationshipName": "customer",
+      "relationshipSide": "left",
+      "relationshipType": "many-to-one"
+    }
+  ],
+  "service": "serviceClass"
+}
